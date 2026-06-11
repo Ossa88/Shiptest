@@ -58,7 +58,8 @@
 /obj/item/weldingtool/ComponentInitialize()
 	. = ..()
 	AddElement(/datum/element/update_icon_updates_onmob)
-	AddElement(/datum/element/tool_flash, light_range)
+	if(light_range > 0)
+		AddElement(/datum/element/tool_flash, light_range)
 	AddElement(/datum/element/robotic_heal, brute_heal = 15, self_delay = 5 SECONDS)
 
 /obj/item/weldingtool/update_icon_state()
@@ -343,7 +344,7 @@
 	start_full = FALSE
 
 /obj/item/weldingtool/old
-	desc = "A standard edition welder provided by Nanotrasen. This one seems to leak a little bit."
+	desc = "A standard edition welder provided by Makosso-Warra. This one seems to leak a little bit."
 	icon = 'icons/obj/tools.dmi'
 	icon_state = "oldwelder"
 

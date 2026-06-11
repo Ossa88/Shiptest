@@ -95,7 +95,7 @@
 	new /obj/item/storage/lockbox/loyalty(src)
 	new /obj/item/clothing/mask/gas/sechailer/swat(src)
 	new /obj/item/storage/box/flashbangs(src)
-	new /obj/item/shield/riot/tele(src)
+	new /obj/item/shield/tele(src)
 	new /obj/item/storage/belt/security/full(src)
 	new /obj/item/gun/energy/sharplite/x01(src)
 	new /obj/item/gun/ballistic/automatic/pistol/commissar(src) //WS edit - free lethals
@@ -284,7 +284,7 @@
 	for(var/i in 1 to 3)
 		new /obj/item/clothing/head/helmet/riot(src)
 	for(var/i in 1 to 3)
-		new /obj/item/shield/riot(src)
+		new /obj/item/shield/tele(src)
 
 /obj/structure/closet/secure_closet/armory2
 	name = "armory ballistics locker"
@@ -369,7 +369,7 @@
 	new /obj/item/reagent_containers/spray/pepper(src)
 	new /obj/item/assembly/flash/handheld(src)
 	new /obj/item/restraints/handcuffs(src)
-	new /obj/item/clothing/gloves/color/latex/nitrile(src)
+	new /obj/item/clothing/gloves/nitrile/blue(src)
 	new /obj/item/clothing/suit/toggle/labcoat/brig_phys(src)
 	new /obj/item/clothing/suit/armor/vest/security/brig_phys(src)
 	new /obj/item/clothing/head/beret/sec/brig_phys(src)
